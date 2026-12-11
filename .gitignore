@@ -1,0 +1,12 @@
+# User data — contains profiles, PIN hashes, and the shared timetable.
+data.json
+data.backup.json
+data.json.tmp
+
+node_modules/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

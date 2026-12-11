@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "e4d1c89e-7c97-4ac8-be25-a85f1adb3c94",
+      "name": "Tamim",
+      "color": "#c8ff5a",
+      "pinSalt": "95c3ae28c5dcdfb83c9c168a4bd35f80",
+      "pinHash": "db4f237e1d19601b328e675faf7d34fab1d15a8fc97027e496ec5180807178cb8fc0e18ac2fab711e851b0f57bc4c0a62f4fbe866504ddfa8db2c77d5945b3b5",
+      "createdAt": "2026-12-11T00:44:23.226Z"
+    }
+  ],
+  "availability": {
+    "e4d1c89e-7c97-4ac8-be25-a85f1adb3c94": []
+  },
+  "requests": [],
+  "sessions": {
+    "09bb64b3f3a46272acad8f05ac7ec1be02077e21ad9f78d90b06b4d5bd57cfa8": {
+      "userId": "e4d1c89e-7c97-4ac8-be25-a85f1adb3c94",
+      "createdAt": "2026-12-11T00:44:23.226Z",
+      "expiresAt": 1799541863226
+    },
+    "4a3ab71e37b739922729308eddf75e7ae7d0fd79c6ccdfcbc5b96469a51cf09c": {
+      "userId": "e4d1c89e-7c97-4ac8-be25-a85f1adb3c94",
+      "createdAt": "2026-12-11T00:50:22.942Z",
+      "expiresAt": 1799542222942
+    }
+  }
+}
